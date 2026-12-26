@@ -35,6 +35,7 @@ Skills for finding vulnerabilities in source code and shipping secure software.
 
 - [anthropics/claude-code-security-review](https://github.com/anthropics/claude-code-security-review) - AI-powered security review GitHub Action using Claude to analyze code changes for security vulnerabilities.
 - [BehiSecc/VibeSec-Skill](https://github.com/BehiSecc/VibeSec-Skill) - Claude Code skill for writing secure code and preventing common vulnerabilities.
+- [abhijeeth12/igotchu](https://github.com/abhijeeth12/igotchu) - Evidence-gated security, supply-chain, and production-readiness audit skill combining local RAG, pre-audit CVE research, and blind verification with SARIF 2.1.0 export.
 
 ## Threat Detection & SOC 🛡️
 
